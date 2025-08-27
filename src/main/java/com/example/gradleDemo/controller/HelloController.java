@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 	public class HelloController {
 		 @GetMapping("/hello")
 		 public String CreateUser() {
-			   return "User1 is Created";
+			   return "User2 is Created";
 			}
 
 	}
